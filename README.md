@@ -1,31 +1,40 @@
 # ¡Hola! 👋 Soy Ana Cecilia
 
-Soy desarrolladora front-end con experiencia en Flutter y base sólida en desarrollo web (JavaScript, React).
-Trabajo construyendo interfaces funcionales, accesibles y alineadas al usuario, desde el diseño en Figma hasta la implementación en código, integrando APIs y cuidando la experiencia de uso.
-Mi formación en Psicología me ayuda a tomar decisiones de UX con foco en las personas y su comportamiento. ✨
+Soy desarrolladora front-end con experiencia en Flutter y desarrollo web. Mi formación en Psicología 
+y UX/UI me ayuda a crear soluciones digitales centradas en las personas.
+
+🌱 Actualmente estudio Ingeniería de Software en la UTP y exploro 
+nuevas formas de construir productos digitales con IA.
 
 ---
 
-### 💻 Habilidades  
-🧩 Front-end Web: HTML | CSS | JavaScript | React.js | Git  
-📱 Front-end Mobile: Flutter  
-🎨 UX/UI Design: Figma | Accesibilidad Web (WCAG, WAVE, AXE DevTools)  
-🧪 Testing: Jest | Flutter UI Test  
-📋 Herramientas ágiles: Trello | Notion | GitHub Projects  
+## 💻 Habilidades
+
+- 🧩 Front-end Web: HTML | CSS | JavaScript | React.js
+- 📱 Mobile: Flutter | Dart | Riverpod
+- 🔗 Integraciones: REST APIs | Dio
+- 🎨 UX/UI Design: Figma | Accesibilidad Web (WCAG, WAVE, AXE DevTools)
+- 🧪 Testing: Jest | Flutter UI Test
+- 🤖 Desarrollo asistido por IA: ChatGPT | Codex | Claude
+- 🛠️ Herramientas: Git | GitHub | Trello | Notion
 
 ---
 
-### 📚 Formación  
-🎓 Bootcamp de Desarrollo Web – **Laboratoria**                                            
-🎓 Professional Developer(fullstack) – **Digital House**                                                   
-🎓 Diseño UX/UI – **Jump Educación** (Codear Futura)
+## 📚 Formación
+
+- 🎓 Ingeniería de Software – UTP (En curso)
+- 🎓 Ingeniero de Producto con IA – Código Facilito (En curso)
+- 🎓 Bootcamp de Desarrollo Web – Laboratoria
+- 🎓 Professional Developer (Full Stack) – Digital House
+- 🎓 Diseño UX/UI – Jump Educación (Codear Futura)
 
 ---
 
-### 🤝 Lo que me mueve  
-Estoy en constante aprendizaje y disfruto trabajar en proyectos donde el diseño y la tecnología se juntan para hacer la vida un poquito más fácil.
+## 🤝 Lo que me mueve
 
-💡 Me interesa colaborar en equipos donde pueda seguir creciendo como **Front-end Developer** y aportar desde el lado **UX**.
+Disfruto combinar tecnología, diseño e inteligencia artificial para resolver problemas reales 
+y hacer la vida de las personas un poquito más fácil.
+
 
 ---
 
