@@ -23,7 +23,7 @@ nuevas formas de construir productos digitales con IA.
 ## 📚 Formación
 
 - 🎓 Ingeniería de Software – UTP (En curso)
-- 🎓 Ingeniero de Producto con IA – Código Facilito (En curso)
+- 🎓 Ingeniería de Producto con IA – Código Facilito (En curso)
 - 🎓 Bootcamp de Desarrollo Web – Laboratoria
 - 🎓 Professional Developer (Full Stack) – Digital House
 - 🎓 Diseño UX/UI – Jump Educación (Codear Futura)
